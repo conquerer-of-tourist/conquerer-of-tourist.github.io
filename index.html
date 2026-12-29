@@ -1,55 +1,89 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>conquerer-of-tourist</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hengsheng Wang</title>
+  <meta name="description" content="Hengsheng Wang, a student at BASIS Independent Bellevue, competitive programmer, and swimmer.">
+  <link rel="icon" href="assets/avatar.png">
   <link rel="stylesheet" href="styles.css">
   <script>
-    window.MathJax = {
-      tex: {
-        inlineMath: [['$', '$']],
-        displayMath: [['$$', '$$']],
-        processEscapes: true
-      },
-      options: {
-        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    try {
+      if (localStorage.getItem("theme") === "light") {
+        document.documentElement.dataset.theme = "light";
       }
-    };
+    } catch {}
   </script>
-  <script
-    id="MathJax-script"
-    async
-    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
-  ></script>
 </head>
 <body>
-  <main class="page">
-    <section class="hero">
-      <p class="hero-kicker">conquerer-of-tourist</p>
-      <h1>Hengsheng Wang</h1>
-      <p class="hero-summary">
-        BASIS Independent Bellevue '30 | Stanford ULO '26
-      </p>
-    </section>
+  <main>
+    <header>
+      <img src="assets/avatar.png" width="96" height="96" alt="">
+      <div>
+        <h1>Hengsheng Wang<span>.</span></h1>
+        <p class="handle">@conquerer-of-tourist</p>
+      </div>
+      <button hidden type="button" aria-label="Use light theme" aria-pressed="false">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41m0-14.14-1.41 1.41M6.34 17.66l-1.41 1.41"/>
+        </svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 12.8A9 9 0 0 1 11.2 3 9 9 0 1 0 21 12.8Z"/>
+        </svg>
+      </button>
+    </header>
 
-    <section class="content-section" id="about">
-      <div class="section-label">
-        <span class="section-number">01</span>
-        <h2>Bio</h2>
-      </div>
-      <div class="section-body">
-        <p>
-          I'm a rising freshman at BASIS Independent Bellevue. I'm a technical team member of the Seattle Area Coding Organization (SACO). I'm also currently assistant coach of the BASIS Competitive Prograaming club.
-        </p>
-        <p>
-          $\text{“There are no atheist pilots; There are no atheists at exam time.”}$
-        </p>
-      </div>
-    </section>
+    <div class="bio">
+      <p>
+        Hi! I’m a student at <a href="https://basisindependent.com/bellevue">BASIS Independent Bellevue</a> (’30).
+        My favorite math problems involve counting and probability.
+      </p>
+      <p>
+        I’m on the technical team at the <a href="https://saco.dev/">Seattle Area Coding Organization</a>
+        and help coach BIBV's competitive programming club (<a href="https://bc3.dev">BC3</a>).
+      </p>
+      <p>I also swim competitively, enjoy playing table tennis, play a little big of Minecraft, and sometimes watch Chinese variety shows.</p>
+    </div>
+
+    <nav aria-label="Social profiles">
+      <a href="https://github.com/conquerer-of-tourist">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.72 1.26 3.38.96.1-.75.4-1.26.73-1.55-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.48.11-3.07 0 0 .98-.31 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.59.24 2.77.12 3.07.75.81 1.19 1.84 1.19 3.11 0 4.46-2.72 5.43-5.3 5.72.42.36.79 1.06.79 2.15v3.18c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/>
+        </svg>
+        GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/hengsheng-wang">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm1.3 8.3h3.3V20H4.3ZM6 4a1.9 1.9 0 1 0 0 3.8A1.9 1.9 0 0 0 6 4Zm4 5.3h3.2v1.45h.05a3.5 3.5 0 0 1 3.16-1.72c3.36 0 3.99 2.21 3.99 5.09V20h-3.34v-5.21c0-1.24-.02-2.85-1.73-2.85-1.74 0-2 1.36-2 2.76V20H10Z"/>
+        </svg>
+        LinkedIn
+      </a>
+      <a href="https://www.instagram.com/conquerer_of_tourist/">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="2" y="2" width="20" height="20" rx="5.6"/>
+            <circle cx="12" cy="12" r="4.7"/>
+          </g>
+          <circle cx="18.1" cy="5.9" r="1.35"/>
+        </svg>
+        Instagram
+      </a>
+    </nav>
   </main>
+  <script>
+    const toggle = document.querySelector("button");
+    const root = document.documentElement;
+    toggle.hidden = false;
+    toggle.setAttribute("aria-pressed", root.dataset.theme === "light");
+    toggle.addEventListener("click", () => {
+      const light = root.dataset.theme !== "light";
+      root.dataset.theme = light ? "light" : "dark";
+      toggle.setAttribute("aria-pressed", light);
+      try {
+        localStorage.setItem("theme", root.dataset.theme);
+      } catch {}
+    });
+  </script>
 </body>
 </html>
